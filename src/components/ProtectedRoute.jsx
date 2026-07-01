@@ -15,10 +15,10 @@ export default function ProtectedRoute({ children }) {
           withCredentials: true,
         });
 
-        console.log("Authenticated:", res.data);
+        // console.log("Authenticated:", res.data);
         setAuthenticated(true);
       } catch (err) {
-        console.log("Auth failed:", err.response?.status, err.response?.data);
+        // console.log("Auth failed:", err.response?.status, err.response?.data);
         setAuthenticated(false);
       } finally {
         setLoading(false);

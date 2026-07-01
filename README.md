@@ -5,14 +5,14 @@ BookNest is a full-stack MERN e-commerce web application for buying books. Users
 ---
 ## Demo Link
 
-[Live Demo]()
+[Live Demo](https://booknest-webapp.vercel.app)
 
 ---
 
 ##  Quick Start
 
 ```
-git clone 
+git clone https://github.com/ankitsahucodes/booknest-app.git
 cd booknest-app
 npm install
 npm run dev
