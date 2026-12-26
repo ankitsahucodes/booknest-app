@@ -87,6 +87,7 @@ const Checkout = () => {
   return (
     <>
       <div className="container mt-5">
+        <title>Checkout | BookNest</title>
         <Link to="/cart" className="btn btn-outline-secondary">
           ← Back to Cart
         </Link>

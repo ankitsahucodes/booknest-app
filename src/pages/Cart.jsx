@@ -21,6 +21,7 @@ const Cart = () => {
           My Cart {cartFull.length != 0 ? "(" + cartFull?.length + ")" : ""}
         </h3>
         <div>
+          <title>Cart | BookNest</title>
           {loading && (
             <div className="text-center my-5">
               <div className="spinner-border text-success" role="status"></div>

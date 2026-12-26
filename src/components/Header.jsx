@@ -41,7 +41,7 @@ const Header = () => {
                   className="nav-link active"
                   aria-current="page"
                   to="/"
-                  title="home"
+                  title="Home"
                 >
                   Home
                 </NavLink>
@@ -52,7 +52,7 @@ const Header = () => {
                   className="nav-link active"
                   aria-current="page"
                   to="/books"
-                  title="books"
+                  title="Books"
                 >
                   Books
                 </NavLink>
@@ -88,7 +88,7 @@ const Header = () => {
                 <NavLink
                   to="/cart"
                   className="nav-link position-relative"
-                  title="cart"
+                  title="Cart"
                 >
                   <span className="position-relative d-inline-block">
                     <img

@@ -93,6 +93,7 @@ const UserProfile = () => {
               >
                 {data.name.charAt(0).toUpperCase()}
               </div>
+              <title>Profile | BookNest</title>
 
               <div className="ms-sm-3">
                 <h4 className="mb-1">{data.name}</h4>

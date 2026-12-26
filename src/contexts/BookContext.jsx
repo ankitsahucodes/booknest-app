@@ -31,7 +31,7 @@ export function BookProvider({ children }) {
 
       setUser(res.data);
       setIsAuthenticated(true);
-    } catch (error) {
+    } catch{
       setUser(null);
   setIsAuthenticated(false);
 
@@ -340,7 +340,7 @@ export function BookProvider({ children }) {
       setTimeout(() => {
         window.location.href = "/";
       }, 1500);
-    } catch (error) {
+    } catch{
       toast.error("Logout failed");
     }
   };

@@ -25,7 +25,7 @@ const Wishlist = () => {
           My Wishlist{" "}
           {wishlistBooks?.length != 0 ? "(" + wishlistBooks?.length + ")" : ""}
         </h3>
-
+            <title>Wishlist | BookNest</title>
         <div>
           {loading && (
             <div className="text-center my-5">

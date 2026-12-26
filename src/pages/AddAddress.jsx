@@ -92,6 +92,7 @@ const AddAddress = () => {
       <Link className="btn btn-outline-secondary" onClick={() => navigate(-1)}>
         ← Back
       </Link>
+      <title>Address | BookNest</title>
 
       <h3 className="mt-3">{editId ? "Edit Address" : "Add New Address"}</h3>
 

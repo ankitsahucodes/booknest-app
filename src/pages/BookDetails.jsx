@@ -50,6 +50,7 @@ const BookDetails = () => {
 
   return (
     <div className="container my-2">
+      <title>{book.title} | BookNest</title>
       <Link to="/books" className="btn btn-outline-secondary mt-2 mb-4">
         ← Back to books
       </Link>

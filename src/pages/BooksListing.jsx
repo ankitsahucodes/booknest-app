@@ -29,6 +29,7 @@ function BooksListing() {
   return (
     <>
       <div>
+        <title>Books | BookNest</title>
         <h3 className="text-center mt-4">
           Showing All Books ({data ? data?.length : "0"})
         </h3>
